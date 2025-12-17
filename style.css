@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: hsl(217, 54%, 11%);
+    font-family: "Outfit", sans-serif;
+}
+p{
+    font-size: 18px;
+    font-weight: 300;
+}
+.container{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 15px;
+    padding: 25px;
+    width: 350px;
+}
+.content .img-box {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background: url(./images/image-equilibrium.jpg) center center/cover no-repeat;
+    position: relative;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+}
+.title{
+    font-weight: 600;
+    font-size: 25px;
+}
+p{
+    margin: 20px 0px;
+    color: hsl(215, 51%, 70%);
+}
+.inf{
+    display: flex;
+    justify-content: space-between;
+}
+.left{
+    display: flex;
+    align-items: center;
+}
+.right{
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+.inf img{
+    width: 15px;
+    margin-right: 5px;
+
+}
+.footer{
+    display: flex;
+    align-items: center;
+
+}
+.footer img{
+    width: 30px;
+    border: 1px #fff solid;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+h2{
+    color: hsl(178, 100%, 50%);
+    font-size: 20px;
+}
+a:hover{
+    color: hsl(178, 100%, 50%);
+}
+.footer a{
+    margin-left: 10px;
+}
+hr{
+    opacity: 0.1;
+}
+/*overlay*/
+.img-box::before{
+content: "";
+position: absolute;
+width: 100%;
+height: 100%;
+background-color: hsl(178, 100%, 50%,0.5);
+border-radius: 15px;
+opacity: 0;
+
+}
+/*eye icon*/
+.img-box::after{
+content: url(./images/icon-view.svg);
+position: absolute;
+top: 135px;
+left: 135px;
+opacity: 0;
+}
+.img-box:hover::after,
+.img-box:hover::before{
+    opacity: 1;
+}
